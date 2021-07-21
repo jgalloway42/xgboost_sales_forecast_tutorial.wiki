@@ -1,0 +1,20 @@
+# XGBoost Sales Forecasting
+
+## Abstract
+This project was created to mimic the functionality outlined in the tutorial found [here](https://medium.com/@oemer.aslantas/a-real-world-example-of-predicting-sales-volume-using-xgboost-with-gridsearch-on-a-jupyternotebook-c6587506128d).
+
+The project comprises data formating, feature engineering, EDA and optimization of an XGBoost regressor via gridsearch.  Overall the forecasting produced very good results with an $R^2$ of 0.87. A short writeup and display of the project highlights follows.
+
+## Dataset
+
+## Data Representation and Processing
+
+## Model Derivation
+
+## Results
+
+## Conclusion
+
+## References
+
+
